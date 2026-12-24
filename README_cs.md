@@ -9,11 +9,11 @@
 >
 > Kompletní dokumentace: [简体中文](README.md) · [English](README_EN.md)
 
-## Co je nového ve v0.5.0
+## Co je nového ve v0.7.0
 
-- **Predikce struktury SWISS-MODEL**: proteiny bez souboru struktury lze modelovat online z uložené sekvence aminokyselin; výsledek se uloží lokálně a propojí se se souborem sekvence a jeho genem. Existující úlohy lze obnovit podle ID projektu.
-- **Řízení projektů ELN/LIMS**: evidence materiálů, strukturovaná měření, pracovní prostory etap, šablony, průběh a zprávy; **BLAST** online (s předkontrolou Primer-BLAST) a ověření celé sekvence s AI zprávou o sestavení.
-- **Průvodce a platformy**: kurzem stylované prohlídky (kapitoly/přestávky); universal build macOS 13+ (Intel a Apple Silicon); rozhraní zůstává ve 20 jazycích.
+- **Protein function workbench**: the structure viewer becomes a five-region workspace linking the 3D viewport, sequence track and Analysis / Layers / Display / Properties dock; adds confidence and PAE, residue cards, interactions / pockets / nucleic-acid contacts, membrane and channel analysis, conservation coloring, structure superposition, interaction complexes, mutation planning, construct design, cleavage-site detection and functional dossiers.
+- **Vector engineering and exact assembly**: the application-system vocabulary grows to 63 systems across 11 families, with the seed component library updated to v32 (1,245 entries); insertion planning now validates orientation, reading frame and restriction sites, with Golden Gate fusion-frame correction, automatic exact insertion and base-by-base product checks.
+- **Workflows, Agent and extras**: broader non-Gibson assembly coverage and ORF summaries in cloning workflows, hardened Agent tool loop, write guards and context compression; this release also includes release notes, a project intro video and an academic presentation.
 
 ## Klíčové funkce
 
@@ -47,6 +47,14 @@
 ![Predikce struktury SWISS-MODEL](screenshots/swissmodel-dialog.png)
 
 ![Řízení projektů a ELN](screenshots/01-projects.png)
+
+![Restriction digest analysis](screenshots/digest.png)
+
+![Sequencing alignment and verification](screenshots/align.png)
+
+![Gel image analysis](screenshots/gel-analysis.png)
+
+![Linear vector map](screenshots/linear-map.png)
 
 ## K čemu se hodí
 

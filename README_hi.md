@@ -7,11 +7,11 @@
 > HelixCraft आणविक जीव विज्ञान और जीन इंजीनियरिंग अनुसंधान के लिए बना डेस्कटॉप सॉफ़्टवेयर है, जो "जीन खोजना → सीक्वेंस पढ़ना → क्लोनिंग डिज़ाइन → वर्चुअल असेंबली → प्रयोग द्वारा सत्यापन → डेटा प्रबंधन" का पूरा वर्कफ़्लो कवर करता है: वेक्टर मैप संपादन, सीक्वेंस विश्लेषण, प्राइमर डिज़ाइन, रेस्ट्रिक्शन डाइजेस्ट व जेल इलेक्ट्रोफ़ोरेसिस सिमुलेशन, क्लोनिंग वर्कफ़्लो, सीक्वेंसिंग क्रोमैटोग्राम विश्लेषण, प्रोटीन विश्लेषण और एक वैकल्पिक AI असिस्टेंट। सारा डेटा आपके अपने कंप्यूटर पर स्थानीय रूप से सुरक्षित रहता है — न कोई अकाउंट बनाना होता है, न क्लाउड पर निर्भर रहना; इंटरफ़ेस 20 भाषाओं में उपलब्ध है।
 > पूरा दस्तावेज़: [简体中文](README.md) · [English](README_EN.md)
 
-## v0.5.0 में नया
+## v0.7.0 में नया
 
-- **SWISS-MODEL संरचना पूर्वानुमान**: जिन प्रोटीन में संरचना फ़ाइल नहीं है, उन्हें सहेजे गए अमीनो-अम्ल अनुक्रम से ऑनलाइन मॉडल किया जा सकता है; परिणाम स्थानीय रूप से सहेजा जाता है और अनुक्रम फ़ाइल तथा उसके जीन से जोड़ा जाता है। मौजूदा कार्यों को प्रोजेक्ट ID से फिर शुरू किया जा सकता है।
-- **ELN/LIMS प्रोजेक्ट प्रबंधन**: सामग्री लेजर, संरचित माप, चरण कार्यक्षेत्र, टेम्पलेट, प्रगति और रिपोर्ट; **BLAST** ऑनलाइन खोज (Primer-BLAST पूर्व-जाँच सहित) और AI निर्माण रिपोर्ट के साथ पूर्ण-श्रृंखला अनुक्रम सत्यापन।
-- **मार्गदर्शन और प्लेटफ़ॉर्म**: अध्याय/विराम के साथ कोर्स-शैली गाइडेड टूर; macOS 13+ universal बिल्ड (Intel और Apple Silicon); इंटरफ़ेस 20 भाषाओं में उपलब्ध।
+- **Protein function workbench**: the structure viewer becomes a five-region workspace linking the 3D viewport, sequence track and Analysis / Layers / Display / Properties dock; adds confidence and PAE, residue cards, interactions / pockets / nucleic-acid contacts, membrane and channel analysis, conservation coloring, structure superposition, interaction complexes, mutation planning, construct design, cleavage-site detection and functional dossiers.
+- **Vector engineering and exact assembly**: the application-system vocabulary grows to 63 systems across 11 families, with the seed component library updated to v32 (1,245 entries); insertion planning now validates orientation, reading frame and restriction sites, with Golden Gate fusion-frame correction, automatic exact insertion and base-by-base product checks.
+- **Workflows, Agent and extras**: broader non-Gibson assembly coverage and ORF summaries in cloning workflows, hardened Agent tool loop, write guards and context compression; this release also includes release notes, a project intro video and an academic presentation.
 
 ## प्रमुख क्षमताएँ
 
@@ -45,6 +45,14 @@
 ![SWISS-MODEL संरचना पूर्वानुमान](screenshots/swissmodel-dialog.png)
 
 ![प्रोजेक्ट प्रबंधन और ELN](screenshots/01-projects.png)
+
+![Restriction digest analysis](screenshots/digest.png)
+
+![Sequencing alignment and verification](screenshots/align.png)
+
+![Gel image analysis](screenshots/gel-analysis.png)
+
+![Linear vector map](screenshots/linear-map.png)
 
 ## आप इससे क्या कर सकते हैं
 

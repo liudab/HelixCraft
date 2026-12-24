@@ -7,11 +7,11 @@ Software de escritorio de ingeniería genética asistido por IA · AI-powered ge
 > HelixCraft es un software de escritorio para la investigación en biología molecular e ingeniería genética que cubre el flujo de trabajo completo: buscar el gen → leer la secuencia → diseñar la clonación → ensamblaje in silico → verificación experimental → gestión de datos. Incluye edición de mapas de vectores, análisis de secuencias, diseño de cebadores, simulación de digestiones de restricción y de electroforesis en gel, flujos de trabajo de clonación, análisis de cromatogramas de secuenciación, análisis de proteínas y un asistente de IA opcional. Todos los datos se guardan en tu propio equipo: no hace falta registrarse ni depender de la nube, y la interfaz está disponible en 20 idiomas.
 > Documentación completa: [简体中文](README.md) · [English](README_EN.md)
 
-## Novedades de la v0.5.0
+## Novedades de la v0.7.0
 
-- **Predicción de estructura SWISS-MODEL**: las proteínas sin archivo de estructura pueden modelarse en línea a partir de la secuencia de aminoácidos guardada; el resultado se guarda localmente y se vincula al archivo de secuencia y a su gen. Los trabajos existentes pueden reanudarse por ID de proyecto.
-- **Gestión de proyectos ELN/LIMS**: registro de materiales, mediciones estructuradas, espacios de trabajo por etapa, plantillas, progreso e informes; **BLAST** en línea (con precomprobación Primer-BLAST) y verificación completa de la secuencia con informe de construcción por IA.
-- **Guía y plataformas**: tutoriales guiados tipo curso (capítulos/pausas); compilación universal para macOS 13+ (Intel y Apple Silicon); la interfaz sigue en 20 idiomas.
+- **Protein function workbench**: the structure viewer becomes a five-region workspace linking the 3D viewport, sequence track and Analysis / Layers / Display / Properties dock; adds confidence and PAE, residue cards, interactions / pockets / nucleic-acid contacts, membrane and channel analysis, conservation coloring, structure superposition, interaction complexes, mutation planning, construct design, cleavage-site detection and functional dossiers.
+- **Vector engineering and exact assembly**: the application-system vocabulary grows to 63 systems across 11 families, with the seed component library updated to v32 (1,245 entries); insertion planning now validates orientation, reading frame and restriction sites, with Golden Gate fusion-frame correction, automatic exact insertion and base-by-base product checks.
+- **Workflows, Agent and extras**: broader non-Gibson assembly coverage and ORF summaries in cloning workflows, hardened Agent tool loop, write guards and context compression; this release also includes release notes, a project intro video and an academic presentation.
 
 ## Funciones clave
 
@@ -45,6 +45,14 @@ Software de escritorio de ingeniería genética asistido por IA · AI-powered ge
 ![Predicción de estructura SWISS-MODEL](screenshots/swissmodel-dialog.png)
 
 ![Gestión de proyectos y ELN](screenshots/01-projects.png)
+
+![Restriction digest analysis](screenshots/digest.png)
+
+![Sequencing alignment and verification](screenshots/align.png)
+
+![Gel image analysis](screenshots/gel-analysis.png)
+
+![Linear vector map](screenshots/linear-map.png)
 
 ## ¿Qué puedes hacer con HelixCraft?
 

@@ -9,11 +9,11 @@
 > 모든 데이터는 사용자 자신의 컴퓨터에만 저장되며 계정 등록이나 클라우드 의존 없이 사용할 수 있습니다. 인터페이스는 20개 언어를 지원합니다.
 > 전체 문서: [简体中文](README.md) · [English](README_EN.md)
 
-## v0.5.0 새 기능
+## v0.7.0 새 기능
 
-- **SWISS-MODEL 구조 예측**: 구조 파일이 없는 단백질은 저장된 아미노산 서열로 온라인 모델링할 수 있습니다. 결과는 로컬에 저장되고 해당 서열 파일과 소속 유전자에 연결됩니다. 기존 작업은 프로젝트 ID로 모니터링을 재개할 수 있습니다.
-- **ELN/LIMS 프로젝트 관리**: 재료 대장, 구조화 측정, 단계 작업 공간, 템플릿, 진행률 및 보고서. **BLAST** 온라인 검색(Primer-BLAST 사전 확인)과 AI 구축 보고서가 포함된 전장 서열 검증을 추가했습니다.
-- **안내 및 플랫폼**: 장/중단점이 있는 코스형 가이드 투어. macOS 13+ universal 빌드(Intel/Apple Silicon). UI는 20개 언어를 유지합니다.
+- **Protein function workbench**: the structure viewer becomes a five-region workspace linking the 3D viewport, sequence track and Analysis / Layers / Display / Properties dock; adds confidence and PAE, residue cards, interactions / pockets / nucleic-acid contacts, membrane and channel analysis, conservation coloring, structure superposition, interaction complexes, mutation planning, construct design, cleavage-site detection and functional dossiers.
+- **Vector engineering and exact assembly**: the application-system vocabulary grows to 63 systems across 11 families, with the seed component library updated to v32 (1,245 entries); insertion planning now validates orientation, reading frame and restriction sites, with Golden Gate fusion-frame correction, automatic exact insertion and base-by-base product checks.
+- **Workflows, Agent and extras**: broader non-Gibson assembly coverage and ORF summaries in cloning workflows, hardened Agent tool loop, write guards and context compression; this release also includes release notes, a project intro video and an academic presentation.
 
 ## 주요 기능 요약
 
@@ -47,6 +47,14 @@
 ![SWISS-MODEL 구조 예측](screenshots/swissmodel-dialog.png)
 
 ![프로젝트 관리 및 ELN](screenshots/01-projects.png)
+
+![Restriction digest analysis](screenshots/digest.png)
+
+![Sequencing alignment and verification](screenshots/align.png)
+
+![Gel image analysis](screenshots/gel-analysis.png)
+
+![Linear vector map](screenshots/linear-map.png)
 
 ## 주요 활용 시나리오
 

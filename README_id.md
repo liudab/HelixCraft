@@ -7,11 +7,11 @@
 > HelixCraft adalah perangkat lunak desktop untuk penelitian biologi molekuler dan rekayasa genetika. Aplikasi ini menemani Anda menyelesaikan alur kerja lengkap "mencari gen → membaca sekuens → mendesain kloning → perakitan virtual → verifikasi eksperimen → manajemen data": penyuntingan peta vektor, analisis sekuens, desain primer, simulasi digesti enzim restriksi dan elektroforesis gel, alur kerja kloning, analisis kromatogram sekuensing, pencarian data spesies, analisis protein, serta asisten AI opsional. Seluruh data tersimpan di komputer Anda sendiri, tanpa perlu mendaftarkan akun dan tanpa ketergantungan pada awan. Antarmuka tersedia dalam 20 bahasa.
 > Dokumen lengkap: [简体中文](README.md) · [English](README_EN.md)
 
-## Yang baru di v0.5.0
+## Yang baru di v0.7.0
 
-- **Prediksi struktur SWISS-MODEL**: protein tanpa file struktur dapat dimodelkan online dari urutan asam amino yang tersimpan; hasilnya disimpan lokal dan ditautkan ke file urutan serta gennya. Tugas yang ada dapat dilanjutkan dengan ID proyek.
-- **Manajemen proyek ELN/LIMS**: buku material, pengukuran terstruktur, ruang kerja tahap, templat, kemajuan dan laporan; **BLAST** online (dengan pra-periksa Primer-BLAST) dan verifikasi urutan seluruh rantai dengan laporan pembangunan AI.
-- **Panduan dan platform**: tur terpandu bergaya kursus (bab/titik jeda); build universal macOS 13+ (Intel dan Apple Silicon); antarmuka tetap tersedia dalam 20 bahasa.
+- **Protein function workbench**: the structure viewer becomes a five-region workspace linking the 3D viewport, sequence track and Analysis / Layers / Display / Properties dock; adds confidence and PAE, residue cards, interactions / pockets / nucleic-acid contacts, membrane and channel analysis, conservation coloring, structure superposition, interaction complexes, mutation planning, construct design, cleavage-site detection and functional dossiers.
+- **Vector engineering and exact assembly**: the application-system vocabulary grows to 63 systems across 11 families, with the seed component library updated to v32 (1,245 entries); insertion planning now validates orientation, reading frame and restriction sites, with Golden Gate fusion-frame correction, automatic exact insertion and base-by-base product checks.
+- **Workflows, Agent and extras**: broader non-Gibson assembly coverage and ORF summaries in cloning workflows, hardened Agent tool loop, write guards and context compression; this release also includes release notes, a project intro video and an academic presentation.
 
 ## Kemampuan utama
 
@@ -45,6 +45,14 @@
 ![Prediksi struktur SWISS-MODEL](screenshots/swissmodel-dialog.png)
 
 ![Manajemen proyek dan ELN](screenshots/01-projects.png)
+
+![Restriction digest analysis](screenshots/digest.png)
+
+![Sequencing alignment and verification](screenshots/align.png)
+
+![Gel image analysis](screenshots/gel-analysis.png)
+
+![Linear vector map](screenshots/linear-map.png)
 
 ## Apa yang bisa Anda lakukan dengan HelixCraft?
 

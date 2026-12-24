@@ -7,11 +7,11 @@
 > HelixCraft เป็นซอฟต์แวร์เดสก์ท็อปสำหรับงานวิจัยด้านชีววิทยาโมเลกุลและวิศวกรรมพันธุกรรม ครอบคลุมขั้นตอนการทำงานครบวงจร "ค้นหายีน → อ่านซีเควนซ์ → ออกแบบการโคลนนิ่ง → ประกอบเสมือน → ตรวจสอบด้วยการทดลอง → จัดการข้อมูล" ทั้งการแก้ไขแผนที่เวกเตอร์ การออกแบบไพรเมอร์ การจำลองการตัดด้วยเอนไซม์ตัดจำเพาะและการเจลอิเล็กโทรโฟรีซิส เวิร์กโฟลว์การโคลนนิ่ง การวิเคราะห์โครมาโตแกรมผลซีเควนซ์ การค้นข้อมูลสปีชีส์ การวิเคราะห์โปรตีน และผู้ช่วย AI แบบเลือกใช้ ข้อมูลทั้งหมดจัดเก็บบนเครื่องของคุณเอง ไม่ต้องสมัครบัญชี ไม่ต้องพึ่งพาคลาวด์ และรองรับอินเทอร์เฟซ 20 ภาษา
 > เอกสารฉบับเต็ม: [简体中文](README.md) · [English](README_EN.md)
 
-## มีอะไรใหม่ใน v0.5.0
+## มีอะไรใหม่ใน v0.7.0
 
-- **การทำนายโครงสร้าง SWISS-MODEL**: โปรตีนที่ไม่มีไฟล์โครงสร้างสามารถสร้างแบบจำลองออนไลน์จากลำดับกรดอะมิโนที่บันทึกไว้ได้ ผลลัพธ์จะถูกบันทึกในเครื่องและเชื่อมโยงกับไฟล์ลำดับและยีนของมัน งานที่มีอยู่สามารถติดตามต่อได้ด้วยรหัสโปรเจกต์
-- **การจัดการโปรเจกต์ ELN/LIMS**: ทะเบียนวัสดุ การวัดแบบมีโครงสร้าง พื้นที่ทำงานตามระยะ เทมเพลต ความคืบหน้าและรายงาน; เพิ่ม **BLAST** ค้นหาออนไลน์ (พร้อมตรวจสอบ Primer-BLAST) และการตรวจสอบลำดับทั้งสายพร้อมรายงานการสร้างด้วย AI
-- **คำแนะนำและแพลตฟอร์ม**: บทแนะนำแบบคอร์ส (บท/จุดพัก) บิลด์ macOS 13+ universal (Intel และ Apple Silicon) อินเทอร์เฟซยังมี 20 ภาษา
+- **Protein function workbench**: the structure viewer becomes a five-region workspace linking the 3D viewport, sequence track and Analysis / Layers / Display / Properties dock; adds confidence and PAE, residue cards, interactions / pockets / nucleic-acid contacts, membrane and channel analysis, conservation coloring, structure superposition, interaction complexes, mutation planning, construct design, cleavage-site detection and functional dossiers.
+- **Vector engineering and exact assembly**: the application-system vocabulary grows to 63 systems across 11 families, with the seed component library updated to v32 (1,245 entries); insertion planning now validates orientation, reading frame and restriction sites, with Golden Gate fusion-frame correction, automatic exact insertion and base-by-base product checks.
+- **Workflows, Agent and extras**: broader non-Gibson assembly coverage and ORF summaries in cloning workflows, hardened Agent tool loop, write guards and context compression; this release also includes release notes, a project intro video and an academic presentation.
 
 ## ความสามารถหลัก
 
@@ -45,6 +45,14 @@
 ![การทำนายโครงสร้าง SWISS-MODEL](screenshots/swissmodel-dialog.png)
 
 ![การจัดการโปรเจกต์และ ELN](screenshots/01-projects.png)
+
+![Restriction digest analysis](screenshots/digest.png)
+
+![Sequencing alignment and verification](screenshots/align.png)
+
+![Gel image analysis](screenshots/gel-analysis.png)
+
+![Linear vector map](screenshots/linear-map.png)
 
 ## ใช้ทำอะไรได้บ้าง
 

@@ -28,21 +28,21 @@ Typical scenarios:
 - Organize vectors, genes, primers and sequencing files per project, transfer them between lab
   computers, and back them up.
 
-## What's new in v0.5.0
+## What's new in v0.7.0
 
-- **SWISS-MODEL structure prediction**: proteins without a structure file can be modelled online from the saved amino-acid sequence; the result is saved locally and linked to the sequence file and its gene. Existing jobs can be resumed by project ID.
-- **ELN/LIMS project manager**: material ledger, structured measurements, stage workspaces, templates, progress and reports; **BLAST** online search (with Primer-BLAST pre-check) and full-chain sequencing verification with an AI build report.
-- **Guidance & platforms**: course-style guided tours with chapters and breakpoints; macOS 13+ universal build (Intel and Apple Silicon); the interface remains available in 20 languages.
+- **Protein function workbench**: the structure viewer becomes a five-region workspace linking the 3D viewport, sequence track and Analysis / Layers / Display / Properties dock; adds confidence and PAE, residue cards, interactions / pockets / nucleic-acid contacts, membrane and channel analysis, conservation coloring, structure superposition, interaction complexes, mutation planning, construct design, cleavage-site detection and functional dossiers.
+- **Vector engineering and exact assembly**: the application-system vocabulary grows to 63 systems across 11 families, with the seed component library updated to v32 (1,245 entries); insertion planning now validates orientation, reading frame and restriction sites, with Golden Gate fusion-frame correction, automatic exact insertion and base-by-base product checks.
+- **Workflows, Agent and extras**: broader non-Gibson assembly coverage and ORF summaries in cloning workflows, hardened Agent tool loop, write guards and context compression; this release also includes release notes, a project intro video and an academic presentation.
 
 ## Key capabilities
 
 - **Gene information retrieval**: local gene library search, NCBI Gene/accession import, species-plugin lookups (RAP-DB / MSU / RiceData, Ensembl Plants, Phytozome), cross-source IDs and references, expression data (ePlant / Expression Atlas), UniProt annotations, and a single gene page with alleles, phenotypes, GO/InterPro and references.
-- **Vector maps & sequence editing**: linked circular/linear map and sequence text; restriction sites, primer bindings, ORFs and mutations overlaid; smart component annotation; publication-quality SVG/PDF/PNG export.
-- **Cloning design**: a 30-node workflow canvas for Gibson, Golden Gate, T4 ligation, TA/TOPO, Gateway LR/BP and BioBrick; real-time in-silico PCR, digest and assembly simulation before any bench work.
+- **Vector maps & sequence editing**: linked circular/linear map and sequence text; restriction sites, primer bindings, ORFs and mutations overlaid; smart component annotation, application-system recognition and insertion planning; publication-quality SVG/PDF/PNG export.
+- **Cloning design**: a 30-node workflow canvas for Gibson, Golden Gate, T4 ligation, TA/TOPO, Gateway LR/BP and BioBrick; real-time in-silico PCR, digest and assembly simulation before any bench work; 20-chapter / 163-step workflow course and 7 batch axes.
 - **Primer design**: general, cloning and qPCR modes with 50+ parameters, Tm/GC/hairpin/dimer scoring, exon-junction strategies and in-silico PCR off-target checks.
 - **Sequencing verification**: AB1 chromatogram viewer, CAP3 read assembly, recombinant-vector full-chain verification (coverage, junctions, variants, reference drift) with an AI build report, ClustalW alignment and trees.
 - **Gel analysis & simulation**: deep-learning lane/band detection, fragment-size and DNA-amount quantitation from a marker, and virtual gel electrophoresis of digest results.
-- **Protein structure & analysis**: Mol* 3D viewer for RCSB PDB / AlphaFold DB and local PDB/mmCIF files, synchronized topology ↔ sequence ↔ 3D views, DSSP secondary structure, distance measurement and custom residue coloring; **SWISS-MODEL prediction** when no structure exists; physicochemical, localization and PTM analysis; `.hcp` protein packages.
+- **Protein workbench & structure analysis**: Mol* 3D viewer with a full protein function workbench (confidence, contacts/pockets, membrane & channels, conservation, superposition, complexes, mutation planning, construct design and cleavage sites); RCSB PDB / AlphaFold DB and local structures, SWISS-MODEL prediction, physicochemical/localization/PTM analysis and .hcp protein packages.
 - **Lab data & collaboration**: ELN/LIMS project manager (materials, structured measurements, stage workspaces, templates, reports), vector/gene/primer/sequencing databases, encrypted LAN transfer, automatic backups; course-style guided tutorials; optional AI assistant; 20-language interface.
 
 ## Screenshots
@@ -55,7 +55,7 @@ Typical scenarios:
 
 ![Cloning workflow](screenshots/06-workflow.png)
 
-![Primer library](screenshots/05-primers.png)
+![Primer design & evaluation](screenshots/05-primers.png)
 
 ![Restriction enzyme library](screenshots/08-enzymes.png)
 
@@ -66,6 +66,14 @@ Typical scenarios:
 ![SWISS-MODEL structure prediction](screenshots/swissmodel-dialog.png)
 
 ![Project manager & ELN](screenshots/01-projects.png)
+
+![Restriction digest analysis](screenshots/digest.png)
+
+![Sequencing alignment and verification](screenshots/align.png)
+
+![Gel image analysis](screenshots/gel-analysis.png)
+
+![Linear vector map](screenshots/linear-map.png)
 
 ## Contents
 
@@ -187,6 +195,8 @@ folder" action.
   programs).
 - **Amino-acid substitution design**: describe mutations as `G168A`; the app validates the original
   residue, picks the minimal-change synonymous codon and writes it back into the sequence.
+- **Vector recognition**: combines component-database homology, backbone signatures and name semantics to identify 63 application systems in 11 families plus common cloning systems, with evidence and confidence; the seed component library is now v32 (1,245 entries).
+- **Insertion planning & exact build**: recommends insertion slot, orientation, reading frame and cloning method for the chosen backbone; validates restriction-ligation and Golden Gate 4 bp fusion-frame chemistry, generates the exact insert product and verifies it base by base.
 
 ### Digestion simulation & virtual electrophoresis
 
@@ -219,6 +229,7 @@ folder" action.
   to match your design base-for-base.**
 - **Cloning system knowledge base**: a semantic model of cloning systems (vector compatibility and
   conversion paths) helps plan routes "from vector A to vector B".
+- **Workflow course & batch execution (v0.6.0)**: 20 chapters / 163 steps cover the workflow library, L1–L6 nodes and canvas, single runs and batch execution; batch mode supports 7 axes, up to 100 combinations after preflight, and run archives export Markdown / CSV reports.
 
 ### Primer design
 
@@ -262,6 +273,11 @@ folder" action.
   Editing annotations later automatically flags the quantitation as stale for recalculation.
 
 ### Protein analysis
+
+- **Protein function workbench (v0.7.0)**: a five-region workspace with 3D viewport, sequence track and an Analysis / Layers / Display / Properties dock; layers can be saved, toggled and adjusted.
+- **Confidence & interactions**: pLDDT / B-factor, AlphaFold PAE, PDBe validation; hydrogen bonds, salt bridges, π stacking and other interaction types; ligand / nucleic-acid contacts and pocket candidates; cross-structure superposition with per-residue deviation, conservation track and 3D coloring.
+- **Membrane & channels**: local transmembrane prediction and structure-based detection, topology and depth coloring, 3D lipid-bilayer representation, channel / bottleneck analysis and adjustable membrane range/position.
+- **Complexes, mutation planning & construct design**: SWISS-MODEL multi-chain modelling, PDB experimental complex lookup; residue cards, mutation plans and mutagenesis primers; construct boundaries / tags / linkers and cleavage-site detection; Markdown functional dossier export.
 
 - **Three linked views**: topology diagram (transmembrane regions, signal peptides, secondary
   structure cartoons) ↔ amino-acid sequence panel (multi-segment selection) ↔ 3D structure

@@ -7,11 +7,11 @@
 > HelixCraft は、分子生物学と遺伝子工学の研究のためのデスクトップアプリケーションです。「遺伝子を調べる → 塩基配列を読む → クローニングを設計する → 仮想アセンブリ → 実験で検証 → データ管理」という一連のワークフローをワンストップでカバーします。ベクターマップ編集、塩基配列解析、プライマー設計、制限酵素消化とゲル電気泳動のシミュレーション、クローンワークフロー、シークエンシングクロマトグラム解析、生物種データの検索、タンパク質解析に加えて、オプションの AI アシスタントを備えています。すべてのデータは自分のコンピューター上に保存され、アカウント登録もクラウドへの依存も不要です。インターフェースは 20 言語に対応しています。
 > 完全なドキュメント：[简体中文](README.md) · [English](README_EN.md)
 
-## v0.5.0 の新機能
+## v0.7.0 の新機能
 
-- **SWISS-MODEL 構造予測**：構造ファイルがないタンパク質は、保存済みのアミノ酸配列からオンラインでモデリングできます。結果はローカルに保存され、配列ファイルと所属遺伝子に関連付けられます。既存ジョブはプロジェクト ID で監視を再開できます。
-- **ELN/LIMS プロジェクト管理**：材料台帳、構造化測定、ステージワークスペース、テンプレート、進捗とレポート。**BLAST** オンライン検索（Primer-BLAST 事前チェック）と、AI 構築レポート付きの全鎖シーケンス検証を追加。
-- **ガイドとプラットフォーム**：章・ブレークポイント付きのコース形式チュートリアル。macOS 13+ universal ビルド（Intel / Apple Silicon）。UI は 20 言語のまま。
+- **Protein function workbench**: the structure viewer becomes a five-region workspace linking the 3D viewport, sequence track and Analysis / Layers / Display / Properties dock; adds confidence and PAE, residue cards, interactions / pockets / nucleic-acid contacts, membrane and channel analysis, conservation coloring, structure superposition, interaction complexes, mutation planning, construct design, cleavage-site detection and functional dossiers.
+- **Vector engineering and exact assembly**: the application-system vocabulary grows to 63 systems across 11 families, with the seed component library updated to v32 (1,245 entries); insertion planning now validates orientation, reading frame and restriction sites, with Golden Gate fusion-frame correction, automatic exact insertion and base-by-base product checks.
+- **Workflows, Agent and extras**: broader non-Gibson assembly coverage and ORF summaries in cloning workflows, hardened Agent tool loop, write guards and context compression; this release also includes release notes, a project intro video and an academic presentation.
 
 ## 機能ハイライト
 
@@ -45,6 +45,14 @@
 ![SWISS-MODEL 構造予測](screenshots/swissmodel-dialog.png)
 
 ![プロジェクト管理と ELN](screenshots/01-projects.png)
+
+![Restriction digest analysis](screenshots/digest.png)
+
+![Sequencing alignment and verification](screenshots/align.png)
+
+![Gel image analysis](screenshots/gel-analysis.png)
+
+![Linear vector map](screenshots/linear-map.png)
 
 ## できること
 

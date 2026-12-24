@@ -7,11 +7,11 @@ Phần mềm desktop hỗ trợ kỹ thuật di truyền nhờ AI · AI-powered 
 > HelixCraft là phần mềm desktop dành cho nghiên cứu sinh học phân tử và kỹ thuật di truyền, đồng hành trọn vẹn quy trình làm việc "tìm gen → đọc trình tự → thiết kế nhân dòng → lắp ghép ảo → xác minh bằng thí nghiệm → quản lý dữ liệu": chỉnh sửa bản đồ vector, phân tích trình tự, thiết kế primer, mô phỏng cắt enzyme giới hạn và điện di trên gel, quy trình nhân dòng, phân tích sắc ký đồ sequen, tra cứu dữ liệu loài, phân tích protein, cùng một trợ lý AI tùy chọn. Toàn bộ dữ liệu được lưu ngay trên máy tính của bạn — không cần đăng ký tài khoản, không phụ thuộc đám mây; giao diện hỗ trợ 20 ngôn ngữ.
 > Tài liệu đầy đủ: [简体中文](README.md) · [English](README_EN.md)
 
-## Có gì mới trong v0.5.0
+## Có gì mới trong v0.7.0
 
-- **Dự đoán cấu trúc SWISS-MODEL**: protein chưa có tệp cấu trúc có thể được mô hình hóa trực tuyến từ trình tự axit amin đã lưu; kết quả được lưu cục bộ và liên kết với tệp trình tự cùng gen của nó. Có thể tiếp tục theo dõi tác vụ cũ bằng mã dự án.
-- **Quản lý dự án ELN/LIMS**: sổ vật tư, đo lường có cấu trúc, không gian theo giai đoạn, mẫu quy trình, tiến độ và báo cáo; **BLAST** trực tuyến (kèm kiểm tra trước Primer-BLAST) và xác minh trình tự toàn chuỗi với báo cáo xây dựng bằng AI.
-- **Hướng dẫn và nền tảng**: hướng dẫn dạng khóa học (chương/điểm dừng); bản dựng macOS 13+ universal (Intel và Apple Silicon); giao diện vẫn có 20 ngôn ngữ.
+- **Protein function workbench**: the structure viewer becomes a five-region workspace linking the 3D viewport, sequence track and Analysis / Layers / Display / Properties dock; adds confidence and PAE, residue cards, interactions / pockets / nucleic-acid contacts, membrane and channel analysis, conservation coloring, structure superposition, interaction complexes, mutation planning, construct design, cleavage-site detection and functional dossiers.
+- **Vector engineering and exact assembly**: the application-system vocabulary grows to 63 systems across 11 families, with the seed component library updated to v32 (1,245 entries); insertion planning now validates orientation, reading frame and restriction sites, with Golden Gate fusion-frame correction, automatic exact insertion and base-by-base product checks.
+- **Workflows, Agent and extras**: broader non-Gibson assembly coverage and ORF summaries in cloning workflows, hardened Agent tool loop, write guards and context compression; this release also includes release notes, a project intro video and an academic presentation.
 
 ## Khả năng chính
 
@@ -45,6 +45,14 @@ Phần mềm desktop hỗ trợ kỹ thuật di truyền nhờ AI · AI-powered 
 ![Dự đoán cấu trúc SWISS-MODEL](screenshots/swissmodel-dialog.png)
 
 ![Quản lý dự án và ELN](screenshots/01-projects.png)
+
+![Restriction digest analysis](screenshots/digest.png)
+
+![Sequencing alignment and verification](screenshots/align.png)
+
+![Gel image analysis](screenshots/gel-analysis.png)
+
+![Linear vector map](screenshots/linear-map.png)
 
 ## Bạn có thể làm gì với HelixCraft?
 

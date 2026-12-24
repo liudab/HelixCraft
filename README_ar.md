@@ -7,11 +7,11 @@
 > HelixCraft هو برنامج سطح مكتب موجَّه لبحوث علم الأحياء الجزيئي وهندسة الجينات، يغطي دورة العمل الكاملة «البحث عن جين ← قراءة التسلسل ← تصميم الاستنساخ ← التجميع الافتراضي ← التحقق التجريبي ← إدارة البيانات»: تحرير خرائط النواقل، وتحليل التسلسلات، وتصميم البادئات، ومحاكاة الهضم بالإنزيمات القاطعة والرحلان الكهربي الهلامي، وسير عمل الاستنساخ، وتحليل كروماتوغرامات التسلسل، وتحليل البروتينات، بالإضافة إلى مساعد ذكاء اصطناعي اختياري. تُخزَّن جميع البيانات على حاسوبك الخاص دون تسجيل حساب ودون الاعتماد على السحابة؛ وتدعم الواجهة 20 لغة.
 > التوثيق الكامل: [简体中文](README.md) · [English](README_EN.md)
 
-## جديد في الإصدار 0.5.0
+## جديد في الإصدار 0.7.0
 
-- **التنبؤ بالبنية عبر SWISS-MODEL**: يمكن نمذجة البروتينات التي لا تحتوي على ملف بنية عبر الإنترنت من تسلسل الأحماض الأمينية المحفوظ؛ يُحفظ الناتج محليًا ويُربط بملف التسلسل وجينه. يمكن استئناف المهام الحالية برقم المشروع.
-- **إدارة مشاريع ELN/LIMS**: سجل المواد، القياسات المنظمة، مساحات المراحل، القوالب، التقدم والتقارير؛ بحث **BLAST** عبر الإنترنت (مع فحص Primer-BLAST المسبق) وتحقق كامل من التسلسل مع تقرير بناء بالذكاء الاصطناعي.
-- **الإرشاد والمنصات**: جولات إرشادية بنمط الدورة (فصول ونقاط توقف)؛ إصدار macOS 13+ universal (Intel وApple Silicon)؛ الواجهة متاحة بـ20 لغة.
+- **Protein function workbench**: the structure viewer becomes a five-region workspace linking the 3D viewport, sequence track and Analysis / Layers / Display / Properties dock; adds confidence and PAE, residue cards, interactions / pockets / nucleic-acid contacts, membrane and channel analysis, conservation coloring, structure superposition, interaction complexes, mutation planning, construct design, cleavage-site detection and functional dossiers.
+- **Vector engineering and exact assembly**: the application-system vocabulary grows to 63 systems across 11 families, with the seed component library updated to v32 (1,245 entries); insertion planning now validates orientation, reading frame and restriction sites, with Golden Gate fusion-frame correction, automatic exact insertion and base-by-base product checks.
+- **Workflows, Agent and extras**: broader non-Gibson assembly coverage and ORF summaries in cloning workflows, hardened Agent tool loop, write guards and context compression; this release also includes release notes, a project intro video and an academic presentation.
 
 ## القدرات الرئيسية
 
@@ -45,6 +45,14 @@
 ![التنبؤ بالبنية عبر SWISS-MODEL](screenshots/swissmodel-dialog.png)
 
 ![إدارة المشروع وELN](screenshots/01-projects.png)
+
+![Restriction digest analysis](screenshots/digest.png)
+
+![Sequencing alignment and verification](screenshots/align.png)
+
+![Gel image analysis](screenshots/gel-analysis.png)
+
+![Linear vector map](screenshots/linear-map.png)
 
 ## ما الذي يمكنك فعله به
 

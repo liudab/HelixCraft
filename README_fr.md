@@ -8,11 +8,11 @@
 - **Prédiction de structure SWISS-MODEL** : pour les protéines sans fichier de structure, modélisez en ligne la séquence d'acides aminés enregistrée ; le résultat est stocké localement et lié au fichier de séquence et à son gène.
 > Documentation complète : [简体中文](README.md) · [English](README_EN.md)
 
-## Nouveautés de la v0.5.0
+## Nouveautés de la v0.7.0
 
-- **Prédiction de structure SWISS-MODEL** : les protéines sans fichier de structure peuvent être modélisées en ligne à partir de la séquence d'acides aminés enregistrée ; le résultat est stocké localement et lié au fichier de séquence et à son gène. Les tâches existantes peuvent être reprises par ID de projet.
-- **Gestion de projet ELN/LIMS** : registre des matériaux, mesures structurées, espaces de travail par étape, modèles, progression et rapports ; **BLAST** en ligne (avec pré-contrôle Primer-BLAST) et vérification complète des séquences avec rapport de construction par IA.
-- **Guidage et plateformes** : tutoriels guidés de type cours (chapitres, reprise) ; build universal macOS 13+ (Intel et Apple Silicon) ; interface toujours en 20 langues.
+- **Protein function workbench**: the structure viewer becomes a five-region workspace linking the 3D viewport, sequence track and Analysis / Layers / Display / Properties dock; adds confidence and PAE, residue cards, interactions / pockets / nucleic-acid contacts, membrane and channel analysis, conservation coloring, structure superposition, interaction complexes, mutation planning, construct design, cleavage-site detection and functional dossiers.
+- **Vector engineering and exact assembly**: the application-system vocabulary grows to 63 systems across 11 families, with the seed component library updated to v32 (1,245 entries); insertion planning now validates orientation, reading frame and restriction sites, with Golden Gate fusion-frame correction, automatic exact insertion and base-by-base product checks.
+- **Workflows, Agent and extras**: broader non-Gibson assembly coverage and ORF summaries in cloning workflows, hardened Agent tool loop, write guards and context compression; this release also includes release notes, a project intro video and an academic presentation.
 
 ## Fonctions clés
 
@@ -46,6 +46,14 @@
 ![Prédiction de structure SWISS-MODEL](screenshots/swissmodel-dialog.png)
 
 ![Gestion de projet et ELN](screenshots/01-projects.png)
+
+![Restriction digest analysis](screenshots/digest.png)
+
+![Sequencing alignment and verification](screenshots/align.png)
+
+![Gel image analysis](screenshots/gel-analysis.png)
+
+![Linear vector map](screenshots/linear-map.png)
 
 ## Ce que vous pouvez en faire
 

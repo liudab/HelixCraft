@@ -14,11 +14,11 @@
 > interface está disponível em 20 idiomas.
 > Documentação completa: [简体中文](README.md) · [English](README_EN.md)
 
-## Novidades da v0.5.0
+## Novidades da v0.7.0
 
-- **Previsão de estrutura SWISS-MODEL**: proteínas sem arquivo de estrutura podem ser modeladas online a partir da sequência de aminoácidos salva; o resultado é salvo localmente e vinculado ao arquivo de sequência e ao seu gene. Tarefas existentes podem ser retomadas pelo ID do projeto.
-- **Gestão de projetos ELN/LIMS**: registro de materiais, medições estruturadas, espaços de trabalho por etapa, modelos, progresso e relatórios; **BLAST** online (com pré-verificação Primer-BLAST) e verificação completa da sequência com relatório de construção por IA.
-- **Orientação e plataformas**: tutoriais guiados em estilo de curso (capítulos/pausas); build universal para macOS 13+ (Intel e Apple Silicon); interface mantida em 20 idiomas.
+- **Protein function workbench**: the structure viewer becomes a five-region workspace linking the 3D viewport, sequence track and Analysis / Layers / Display / Properties dock; adds confidence and PAE, residue cards, interactions / pockets / nucleic-acid contacts, membrane and channel analysis, conservation coloring, structure superposition, interaction complexes, mutation planning, construct design, cleavage-site detection and functional dossiers.
+- **Vector engineering and exact assembly**: the application-system vocabulary grows to 63 systems across 11 families, with the seed component library updated to v32 (1,245 entries); insertion planning now validates orientation, reading frame and restriction sites, with Golden Gate fusion-frame correction, automatic exact insertion and base-by-base product checks.
+- **Workflows, Agent and extras**: broader non-Gibson assembly coverage and ORF summaries in cloning workflows, hardened Agent tool loop, write guards and context compression; this release also includes release notes, a project intro video and an academic presentation.
 
 ## Principais recursos
 
@@ -52,6 +52,14 @@
 ![Previsão de estrutura SWISS-MODEL](screenshots/swissmodel-dialog.png)
 
 ![Gestão de projetos e ELN](screenshots/01-projects.png)
+
+![Restriction digest analysis](screenshots/digest.png)
+
+![Sequencing alignment and verification](screenshots/align.png)
+
+![Gel image analysis](screenshots/gel-analysis.png)
+
+![Linear vector map](screenshots/linear-map.png)
 
 ## O que você pode fazer
 

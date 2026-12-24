@@ -8,11 +8,11 @@
 >
 > Volledige documentatie: [简体中文](README.md) · [English](README_EN.md)
 
-## Nieuw in v0.5.0
+## Nieuw in v0.7.0
 
-- **SWISS-MODEL-structuurvoorspelling**: eiwitten zonder structuurbestand kunnen online worden gemodelleerd op basis van de opgeslagen aminozuursequentie; het resultaat wordt lokaal opgeslagen en gekoppeld aan het sequentiebestand en het bijbehorende gen. Bestaande taken kunnen met een project-ID worden hervat.
-- **ELN/LIMS-projectbeheer**: materiaalregister, gestructureerde metingen, fasewerkruimtes, sjablonen, voortgang en rapporten; **BLAST** online zoeken (met Primer-BLAST-voorcontrole) en volledige sequentieverificatie met AI-bouwrapport.
-- **Begeleiding en platforms**: cursusachtige rondleidingen (hoofdstukken/pauzes); macOS 13+ universal build (Intel en Apple Silicon); interface blijft in 20 talen.
+- **Protein function workbench**: the structure viewer becomes a five-region workspace linking the 3D viewport, sequence track and Analysis / Layers / Display / Properties dock; adds confidence and PAE, residue cards, interactions / pockets / nucleic-acid contacts, membrane and channel analysis, conservation coloring, structure superposition, interaction complexes, mutation planning, construct design, cleavage-site detection and functional dossiers.
+- **Vector engineering and exact assembly**: the application-system vocabulary grows to 63 systems across 11 families, with the seed component library updated to v32 (1,245 entries); insertion planning now validates orientation, reading frame and restriction sites, with Golden Gate fusion-frame correction, automatic exact insertion and base-by-base product checks.
+- **Workflows, Agent and extras**: broader non-Gibson assembly coverage and ORF summaries in cloning workflows, hardened Agent tool loop, write guards and context compression; this release also includes release notes, a project intro video and an academic presentation.
 
 ## Kernfuncties
 
@@ -46,6 +46,14 @@
 ![SWISS-MODEL-structuurvoorspelling](screenshots/swissmodel-dialog.png)
 
 ![Projectbeheer en ELN](screenshots/01-projects.png)
+
+![Restriction digest analysis](screenshots/digest.png)
+
+![Sequencing alignment and verification](screenshots/align.png)
+
+![Gel image analysis](screenshots/gel-analysis.png)
+
+![Linear vector map](screenshots/linear-map.png)
 
 ## Wat kun je ermee doen
 

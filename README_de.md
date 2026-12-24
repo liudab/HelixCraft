@@ -7,11 +7,11 @@
 > HelixCraft ist eine Desktop-Software für die Forschung in Molekularbiologie und Gentechnik. Sie deckt den vollständigen Arbeitsablauf ab — vom Auffinden von Genen über das Lesen von Sequenzen und das Planen von Klonierungen bis zur virtuellen Assembly, experimentellen Verifikation und Datenverwaltung: Vektorkarten-Editor, Sequenzanalyse, Primerdesign, Restriktionsverdau- und Gelelektrophorese-Simulation, Klonierungs-Workflows, Sequenzier-Chromatogramme, Proteinanalyse und ein optionaler KI-Assistent. Alle Daten bleiben lokal auf Ihrem eigenen Rechner — keine Registrierung, keine Cloud-Abhängigkeit; die Oberfläche ist in 20 Sprachen verfügbar.
 > Vollständige Dokumentation: [简体中文](README.md) · [English](README_EN.md)
 
-## Neu in v0.5.0
+## Neu in v0.7.0
 
-- **SWISS-MODEL-Strukturvorhersage**: Proteine ohne Strukturdatei können aus der gespeicherten Aminosäuresequenz online modelliert werden; das Ergebnis wird lokal gespeichert und mit der Sequenzdatei und ihrem Gen verknüpft. Bestehende Aufträge lassen sich über die Projekt-ID weiter beobachten.
-- **ELN/LIMS-Projektverwaltung**: Materialregister, strukturierte Messungen, Phasen-Arbeitsbereiche, Vorlagen, Fortschritt und Berichte; **BLAST**-Onlinesuche (mit Primer-BLAST-Vorprüfung) und vollständige Sequenzvalidierung mit KI-Baubericht.
-- **Anleitung & Plattformen**: kursartige Touren mit Kapiteln und Haltepunkten; macOS-13+-Universal-Build (Intel und Apple Silicon); Oberfläche weiterhin in 20 Sprachen.
+- **Protein function workbench**: the structure viewer becomes a five-region workspace linking the 3D viewport, sequence track and Analysis / Layers / Display / Properties dock; adds confidence and PAE, residue cards, interactions / pockets / nucleic-acid contacts, membrane and channel analysis, conservation coloring, structure superposition, interaction complexes, mutation planning, construct design, cleavage-site detection and functional dossiers.
+- **Vector engineering and exact assembly**: the application-system vocabulary grows to 63 systems across 11 families, with the seed component library updated to v32 (1,245 entries); insertion planning now validates orientation, reading frame and restriction sites, with Golden Gate fusion-frame correction, automatic exact insertion and base-by-base product checks.
+- **Workflows, Agent and extras**: broader non-Gibson assembly coverage and ORF summaries in cloning workflows, hardened Agent tool loop, write guards and context compression; this release also includes release notes, a project intro video and an academic presentation.
 
 ## Kernfunktionen
 
@@ -45,6 +45,14 @@
 ![SWISS-MODEL-Strukturvorhersage](screenshots/swissmodel-dialog.png)
 
 ![Projektverwaltung und ELN](screenshots/01-projects.png)
+
+![Restriction digest analysis](screenshots/digest.png)
+
+![Sequencing alignment and verification](screenshots/align.png)
+
+![Gel image analysis](screenshots/gel-analysis.png)
+
+![Linear vector map](screenshots/linear-map.png)
 
 ## Was Sie damit machen können
 

@@ -7,11 +7,11 @@
 > HelixCraft är en skrivbordsapplikation för forskning inom molekylärbiologi och genteknik. Den täcker hela arbetsflödet — från att hitta en gen och läsa sekvenser till att designa kloneringar, göra virtuell assembly, verifiera experiment och hantera data: redigering av vektorkartor, sekvensanalys, primerdesign, simulering av restriktionsklyvning och gelelektrofores, kloningsarbetsflöden, analys av sekvenseringskromatogram, uppslag i artdata, proteinanalys och en valfri AI-assistent. All data lagras lokalt på din egen dator — inget konto behövs och inget moln krävs; gränssnittet finns på 20 språk.
 > Fullständig dokumentation: [简体中文](README.md) · [English](README_EN.md)
 
-## Nyheter i v0.5.0
+## Nyheter i v0.7.0
 
-- **SWISS-MODEL-strukturprediktion**: proteiner utan strukturfil kan modelleras online från den sparade aminosyrasekvensen; resultatet sparas lokalt och kopplas till sekvensfilen och dess gen. Befintliga jobb kan återupptas med projekt-ID.
-- **ELN/LIMS-projektledning**: materialregister, strukturerade mätningar, fasarbetsytor, mallar, framsteg och rapporter; **BLAST** onlinesökning (med Primer-BLAST-förkontroll) och fullständig sekvensverifiering med AI-byggrapport.
-- **Vägledning och plattformar**: kursliknande guidade turer (kapitel/pauser); macOS 13+ universal build (Intel och Apple Silicon); gränssnittet finns kvar på 20 språk.
+- **Protein function workbench**: the structure viewer becomes a five-region workspace linking the 3D viewport, sequence track and Analysis / Layers / Display / Properties dock; adds confidence and PAE, residue cards, interactions / pockets / nucleic-acid contacts, membrane and channel analysis, conservation coloring, structure superposition, interaction complexes, mutation planning, construct design, cleavage-site detection and functional dossiers.
+- **Vector engineering and exact assembly**: the application-system vocabulary grows to 63 systems across 11 families, with the seed component library updated to v32 (1,245 entries); insertion planning now validates orientation, reading frame and restriction sites, with Golden Gate fusion-frame correction, automatic exact insertion and base-by-base product checks.
+- **Workflows, Agent and extras**: broader non-Gibson assembly coverage and ORF summaries in cloning workflows, hardened Agent tool loop, write guards and context compression; this release also includes release notes, a project intro video and an academic presentation.
 
 ## Funktioner i korthet
 
@@ -45,6 +45,14 @@
 ![SWISS-MODEL-strukturprediktion](screenshots/swissmodel-dialog.png)
 
 ![Projektledning och ELN](screenshots/01-projects.png)
+
+![Restriction digest analysis](screenshots/digest.png)
+
+![Sequencing alignment and verification](screenshots/align.png)
+
+![Gel image analysis](screenshots/gel-analysis.png)
+
+![Linear vector map](screenshots/linear-map.png)
 
 ## Vad du kan använda den till
 

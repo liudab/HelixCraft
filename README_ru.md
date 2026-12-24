@@ -7,11 +7,11 @@
 > HelixCraft — настольное приложение для исследований в области молекулярной биологии и генной инженерии. Оно охватывает полный рабочий процесс «найти ген → прочитать последовательности → спроектировать клонирование → виртуальная сборка → экспериментальная проверка → управление данными»: редактор карт векторов, анализ последовательностей, конструирование праймеров, моделирование рестрикции и гель-электрофореза, рабочие процессы клонирования, анализ хроматограмм секвенирования, анализ белков и опциональный ИИ-ассистент. Все данные хранятся локально на вашем компьютере — не нужна ни регистрация, ни облако; интерфейс доступен на 20 языках.
 > Полная документация: [简体中文](README.md) · [English](README_EN.md)
 
-## Что нового в v0.5.0
+## Что нового в v0.7.0
 
-- **Предсказание структуры SWISS-MODEL**: белки без файла структуры можно моделировать онлайн по сохранённой аминокислотной последовательности; результат сохраняется локально и связывается с файлом последовательности и его геном. Существующие задачи можно возобновить по ID проекта.
-- **Управление проектами ELN/LIMS**: реестр материалов, структурированные измерения, рабочие пространства этапов, шаблоны, прогресс и отчёты; **BLAST** онлайн (с предварительной проверкой Primer-BLAST) и полная проверка последовательности с ИИ-отчётом о сборке.
-- **Обучение и платформы**: интерактивные курсы (главы/точки останова); universal-сборка macOS 13+ (Intel и Apple Silicon); интерфейс по-прежнему на 20 языках.
+- **Protein function workbench**: the structure viewer becomes a five-region workspace linking the 3D viewport, sequence track and Analysis / Layers / Display / Properties dock; adds confidence and PAE, residue cards, interactions / pockets / nucleic-acid contacts, membrane and channel analysis, conservation coloring, structure superposition, interaction complexes, mutation planning, construct design, cleavage-site detection and functional dossiers.
+- **Vector engineering and exact assembly**: the application-system vocabulary grows to 63 systems across 11 families, with the seed component library updated to v32 (1,245 entries); insertion planning now validates orientation, reading frame and restriction sites, with Golden Gate fusion-frame correction, automatic exact insertion and base-by-base product checks.
+- **Workflows, Agent and extras**: broader non-Gibson assembly coverage and ORF summaries in cloning workflows, hardened Agent tool loop, write guards and context compression; this release also includes release notes, a project intro video and an academic presentation.
 
 ## Ключевые возможности
 
@@ -45,6 +45,14 @@
 ![Предсказание структуры SWISS-MODEL](screenshots/swissmodel-dialog.png)
 
 ![Управление проектами и ELN](screenshots/01-projects.png)
+
+![Restriction digest analysis](screenshots/digest.png)
+
+![Sequencing alignment and verification](screenshots/align.png)
+
+![Gel image analysis](screenshots/gel-analysis.png)
+
+![Linear vector map](screenshots/linear-map.png)
 
 ## Что можно делать с помощью HelixCraft
 
