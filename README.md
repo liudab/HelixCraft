@@ -307,7 +307,7 @@ Türkçe、Nederlands、Polski、Svenska、Čeština。可在「设置 → 语�
 
 ## 许可证
 
-[MIT](LICENSE)
+[HelixCraft Non-Commercial + No Claude License (MITNC-NC 1.0)](LICENSE)
 
 ## 联系
 

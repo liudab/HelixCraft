@@ -142,7 +142,7 @@ v0.3.7 以降、すべての機能モジュールが 20 言語に完全対応し
 
 ## ライセンス
 
-[MIT](LICENSE)
+[HelixCraft Non-Commercial + No Claude License (MITNC-NC 1.0)](LICENSE)
 
 ## お問い合わせ
 

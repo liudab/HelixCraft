@@ -142,7 +142,7 @@ v0.3.7 से सभी फ़ीचर मॉड्यूल 20 भाषाओ
 
 ## लाइसेंस
 
-[MIT](LICENSE)
+[HelixCraft Non-Commercial + No Claude License (MITNC-NC 1.0)](LICENSE)
 
 ## संपर्क
 

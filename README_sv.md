@@ -142,7 +142,7 @@ Det här arkivet används endast för att **distribuera installationspaket och m
 
 ## Licens
 
-[MIT](LICENSE)
+[HelixCraft Non-Commercial + No Claude License (MITNC-NC 1.0)](LICENSE)
 
 ## Kontakt
 

@@ -142,7 +142,7 @@ Tento repozitář slouží výhradně k **distribuci instalačních balíčků a
 
 ## Licence
 
-[MIT](LICENSE)
+[HelixCraft Non-Commercial + No Claude License (MITNC-NC 1.0)](LICENSE)
 
 ## Kontakt
 

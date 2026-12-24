@@ -140,7 +140,7 @@ Questo repository serve esclusivamente a **distribuire i programmi di installazi
 
 ## Licenza
 
-[MIT](LICENSE)
+[HelixCraft Non-Commercial + No Claude License (MITNC-NC 1.0)](LICENSE)
 
 ## Contatti
 

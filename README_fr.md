@@ -139,7 +139,7 @@ Ce dépôt sert uniquement à **distribuer les installateurs et le manifeste de 
 
 ## Licence
 
-[MIT](LICENSE)
+[HelixCraft Non-Commercial + No Claude License (MITNC-NC 1.0)](LICENSE)
 
 ## Contact
 

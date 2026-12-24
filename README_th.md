@@ -142,7 +142,7 @@
 
 ## สัญญาอนุญาต
 
-[MIT](LICENSE)
+[HelixCraft Non-Commercial + No Claude License (MITNC-NC 1.0)](LICENSE)
 
 ## ติดต่อ
 

@@ -142,7 +142,7 @@
 
 ## الترخيص
 
-[MIT](LICENSE)
+[HelixCraft Non-Commercial + No Claude License (MITNC-NC 1.0)](LICENSE)
 
 ## التواصل
 

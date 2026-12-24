@@ -144,7 +144,7 @@ v0.3.7부터 모든 기능 모듈이 20개 언어를 완전히 지원합니다: 
 
 ## 라이선스
 
-[MIT](LICENSE)
+[HelixCraft Non-Commercial + No Claude License (MITNC-NC 1.0)](LICENSE)
 
 ## 연락처
 

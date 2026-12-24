@@ -142,7 +142,7 @@ To repozytorium służy wyłącznie do **dystrybucji pakietów instalacyjnych i 
 
 ## Licencja
 
-[MIT](LICENSE)
+[HelixCraft Non-Commercial + No Claude License (MITNC-NC 1.0)](LICENSE)
 
 ## Kontakt
 

@@ -142,7 +142,7 @@ Bu depo yalnızca **kurulum paketlerini ve çevrimiçi güncelleme manifestosunu
 
 ## Lisans
 
-[MIT](LICENSE)
+[HelixCraft Non-Commercial + No Claude License (MITNC-NC 1.0)](LICENSE)
 
 ## İletişim
 

@@ -145,7 +145,7 @@ Dezelfde repository wordt synchroon bijgehouden op [GitHub](https://github.com/l
 
 ## Licentie
 
-[MIT](LICENSE)
+[HelixCraft Non-Commercial + No Claude License (MITNC-NC 1.0)](LICENSE)
 
 ## Contact
 
